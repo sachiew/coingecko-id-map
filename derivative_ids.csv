@@ -13,10 +13,10 @@ tapbit-futures,Tapbit (Futures)
 bitget_futures,Bitget Futures
 toobit_derivatives,Toobit Futures
 deribit,Deribit
-orangex_futures,OrangeX Futures
-coinup-futures,CoinUp.io (Futures)
-bydfi-futures,BYDFi (Futures)
 kcex-futures,KCEX (Futures)
+coinup-futures,CoinUp.io (Futures)
+orangex_futures,OrangeX Futures
+bydfi-futures,BYDFi (Futures)
 bingx_futures,BingX (Futures)
 kumex,KuCoin Futures
 crypto_com_futures,Crypto.com Exchange (Futures)
@@ -25,14 +25,14 @@ phemex_futures,Phemex (Futures)
 evedex,EVEDEX
 bitkan-futures,BitKan (Futures)
 ourbit-futures,Ourbit (Futures)
+bitrue_futures,Bitrue (Futures)
 biconomy-futures,Biconomy (Futures)
-deepcoin_derivatives,Deepcoin (Derivatives)
 bitfinex_futures,Bitfinex (Futures)
 variational-omni,Variational Omni
-bitrue_futures,Bitrue (Futures)
 huobi_dm,HTX Futures
-prime_xbt,PrimeXBT
+deepcoin_derivatives,Deepcoin (Derivatives)
 bitunix_futures,Bitunix Futures
+prime_xbt,PrimeXBT
 blofin,BloFin (Futures)
 lighter,Lighter
 kraken_futures,Kraken (Futures)
@@ -43,15 +43,15 @@ hotcoin-futures,Hotcoin (Futures)
 gmx-perpetuals-v2-solana,GMX Perpetuals V2 (Solana)
 zoomex-futures,Zoomex (Futures)
 robinhood-chain-lighter-futures,Robinhood Chain Lighter (Futures)
-qfex,QFEX
 antarctic,Antarctic 
+qfex,QFEX
 alphax-futures,AlphaX (Futures)
 levex-futures,LeveX (Futures)
 io-trader,IO Trader
 kalshi,Kalshi
 arcus-futures,Arcus (Futures)
-derive-futures,Derive (Futures)
 btse_futures,BTSE (Futures)
+derive-futures,Derive (Futures)
 sodex-futures,SoDEX (Futures)
 apex-omni,ApeX Omni
 xox,XOX
@@ -61,12 +61,12 @@ pacifica,Pacifica
 ondo-perps,Ondo Perps
 extended,Extended
 risex,RISEx
-gmx-perpetuals-v2-arbitrum,GMX Perpetuals V2 (Arbitrum)
 orderly_network_derivatives_evm,Orderly (Derivatives)
+gmx-perpetuals-v2-arbitrum,GMX Perpetuals V2 (Arbitrum)
 niza-fun-futures,Niza.fun (Futures)
 phoenix,Phoenix
-dydx_chain,dYdX Chain
 backpack-futures,Backpack (Futures)
+dydx_chain,dYdX Chain
 nado,Nado
 bitstamp-futures,Bitstamp by Robinhood (Futures)
 globe_exchange_derivatives,Globe (Derivatives)
@@ -83,10 +83,10 @@ decibel,Decibel
 bigone_futures,BigONE Futures
 katana-perps,Katana Perps
 gemini_derivatives,Gemini Derivatives
-gtrade-arbitrum,gTrade (Arbitrum)
-delta_futures,Delta Exchange (Futures)
 injective_futures,Helix (Futures)
+gtrade-arbitrum,gTrade (Arbitrum)
 strike-finance,Strike Finance
+delta_futures,Delta Exchange (Futures)
 valr-futures,VALR Futures
 synfutures,SynFutures
 storm-trade,Storm Trade
@@ -95,6 +95,7 @@ kiloex-bsc,KiloEx (BSC)
 kiloex-base,KiloEx (Base)
 hitbtc_derivatives,HitBTC (Derivatives)
 synthetix-perps,Synthetix
+standx,StandX
 sparkdex-perps,SparkDEX Perps
 kiloex-opbnb,KiloEx (opBnb)
 turboflow,TurboFlow
@@ -213,7 +214,6 @@ gmx-perpetuals-v2-botanix,GMX Perpetuals V2 (Botanix)
 flash-trade,Flash Trade
 navigator,Navigator
 ln-exchange-futures,LN Exchange (Futures)
-standx,StandX
 sunperp,Sunperp
 aivora-exchange-futures,Aivora Exchange (Futures)
 monday-trade-perp-dex,Monday Trade Perp DEX
