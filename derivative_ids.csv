@@ -1,74 +1,74 @@
 id,name
 binance_futures,Binance (Futures)
 okex_swap,OKX (Futures)
+mxc_futures,MEXC (Futures)
 coinw_futures,CoinW (Futures)
 gate_futures,Gate (Futures)
-mxc_futures,MEXC (Futures)
 hyperliquid,Hyperliquid (Futures)
 bybit,Bybit (Futures)
-xt_derivatives,XT.COM (Derivatives)
 weex-futures,WEEX (Futures)
-whitebit_futures,WhiteBIT Futures
+xt_derivatives,XT.COM (Derivatives)
 orangex_futures,OrangeX Futures
+whitebit_futures,WhiteBIT Futures
 tapbit-futures,Tapbit (Futures)
-bitget_futures,Bitget Futures
-kcex-futures,KCEX (Futures)
 toobit_derivatives,Toobit Futures
-bingx_futures,BingX (Futures)
+bitget_futures,Bitget Futures
 deribit,Deribit
-coinup-futures,CoinUp.io (Futures)
+bingx_futures,BingX (Futures)
+kcex-futures,KCEX (Futures)
 bydfi-futures,BYDFi (Futures)
+coinup-futures,CoinUp.io (Futures)
+deepcoin_derivatives,Deepcoin (Derivatives)
 kumex,KuCoin Futures
 crypto_com_futures,Crypto.com Exchange (Futures)
-deepcoin_derivatives,Deepcoin (Derivatives)
 aster,Aster (Futures)
 phemex_futures,Phemex (Futures)
-evedex,EVEDEX
 ourbit-futures,Ourbit (Futures)
-bitkan-futures,BitKan (Futures)
+evedex,EVEDEX
 bitrue_futures,Bitrue (Futures)
+bitkan-futures,BitKan (Futures)
 biconomy-futures,Biconomy (Futures)
 bitfinex_futures,Bitfinex (Futures)
 variational-omni,Variational Omni
-prime_xbt,PrimeXBT
 huobi_dm,HTX Futures
 bitunix_futures,Bitunix Futures
+prime_xbt,PrimeXBT
 blofin,BloFin (Futures)
 lighter,Lighter
 kraken_futures,Kraken (Futures)
 grvt_futures,GRVT
 edgex,edgeX
-lbank-futures,LBank (Futures)
 alphax-futures,AlphaX (Futures)
-kalshi,Kalshi
+lbank-futures,LBank (Futures)
 hotcoin-futures,Hotcoin (Futures)
-gmx-perpetuals-v2-solana,GMX Perpetuals V2 (Solana)
-zoomex-futures,Zoomex (Futures)
-robinhood-chain-lighter-futures,Robinhood Chain Lighter (Futures)
 qfex,QFEX
+kalshi,Kalshi
+gmx-perpetuals-v2-solana,GMX Perpetuals V2 (Solana)
+robinhood-chain-lighter-futures,Robinhood Chain Lighter (Futures)
+zoomex-futures,Zoomex (Futures)
 antarctic,Antarctic 
 levex-futures,LeveX (Futures)
 io-trader,IO Trader
+derive-futures,Derive (Futures)
 btse_futures,BTSE (Futures)
 arcus-futures,Arcus (Futures)
-derive-futures,Derive (Futures)
 sodex-futures,SoDEX (Futures)
 apex-omni,ApeX Omni
 bbx,BBX
 xox,XOX
 polymarket-perps,Polymarket Perps
+dydx_chain,dYdX Chain
 pacifica,Pacifica
 ondo-perps,Ondo Perps
 phoenix,Phoenix
 extended,Extended
 risex,RISEx
-gmx-perpetuals-v2-arbitrum,GMX Perpetuals V2 (Arbitrum)
 orderly_network_derivatives_evm,Orderly (Derivatives)
+gmx-perpetuals-v2-arbitrum,GMX Perpetuals V2 (Arbitrum)
 niza-fun-futures,Niza.fun (Futures)
-dydx_chain,dYdX Chain
 nado,Nado
-backpack-futures,Backpack (Futures)
 bitstamp-futures,Bitstamp by Robinhood (Futures)
+backpack-futures,Backpack (Futures)
 globe_exchange_derivatives,Globe (Derivatives)
 woo_network_futures,WOO X (Futures)
 aqx_derivatives,Flipster
@@ -77,31 +77,31 @@ paradex,Paradex
 aevo,Aevo
 gate-perp-dex,Gate DEX
 bulk,BULK
-gmx-perpetuals-v2-avalanche,GMX Perpetuals V2 (Avalanche)
 decibel,Decibel
+gmx-perpetuals-v2-avalanche,GMX Perpetuals V2 (Avalanche)
 bigone_futures,BigONE Futures
 katana-perps,Katana Perps
 gemini_derivatives,Gemini Derivatives
-gtrade-arbitrum,gTrade (Arbitrum)
 injective_futures,Helix (Futures)
 strike-finance,Strike Finance
-synfutures,SynFutures
-delta_futures,Delta Exchange (Futures)
+gtrade-arbitrum,gTrade (Arbitrum)
 valr-futures,VALR Futures
+synfutures,SynFutures
+gtrade-base,gTrade (Base)
 storm-trade,Storm Trade
 hashkey-global-futures,HashKey Global (Futures)
-gtrade-base,gTrade (Base)
 kiloex-bsc,KiloEx (BSC)
-kiloex-base,KiloEx (Base)
 hitbtc_derivatives,HitBTC (Derivatives)
-turboflow,TurboFlow
+kiloex-base,KiloEx (Base)
+delta_futures,Delta Exchange (Futures)
 synthetix-perps,Synthetix
 sparkdex-perps,SparkDEX Perps
 kiloex-opbnb,KiloEx (opBnb)
-gtrade-polygon,gTrade (Polygon)
+turboflow,TurboFlow
 dipcoin-futures,Dipcoin (Futures)
-deriw,DeriW
 margin-trade-futures,Margin Trade (Futures)
+deriw,DeriW
+gtrade-polygon,gTrade (Polygon)
 bitmex,BitMEX (Derivative)
 bitflyer_futures,Bitflyer (Futures)
 gmo_japan_futures,GMO Coin Japan (Futures)
