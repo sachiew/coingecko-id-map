@@ -1,107 +1,104 @@
 id,name
 binance_futures,Binance (Futures)
 okex_swap,OKX (Futures)
-gate_futures,Gate (Futures)
+orangex_futures,OrangeX Futures
 xt_derivatives,XT.COM (Derivatives)
+gate_futures,Gate (Futures)
 hyperliquid,Hyperliquid (Futures)
 weex-futures,WEEX (Futures)
-orangex_futures,OrangeX Futures
-mxc_futures,MEXC (Futures)
 bybit,Bybit (Futures)
+mxc_futures,MEXC (Futures)
+toobit_derivatives,Toobit Futures
 coinw_futures,CoinW (Futures)
 whitebit_futures,WhiteBIT Futures
-toobit_derivatives,Toobit Futures
-bitget_futures,Bitget Futures
 tapbit-futures,Tapbit (Futures)
+deepcoin_derivatives,Deepcoin (Derivatives)
+bitget_futures,Bitget Futures
 bydfi-futures,BYDFi (Futures)
 deribit,Deribit
 bingx_futures,BingX (Futures)
 kcex-futures,KCEX (Futures)
-deepcoin_derivatives,Deepcoin (Derivatives)
 coinup-futures,CoinUp.io (Futures)
 kumex,KuCoin Futures
+bitrue_futures,Bitrue (Futures)
 crypto_com_futures,Crypto.com Exchange (Futures)
 phemex_futures,Phemex (Futures)
-bitrue_futures,Bitrue (Futures)
 evedex,EVEDEX
 ourbit-futures,Ourbit (Futures)
 aster,Aster (Futures)
 bitkan-futures,BitKan (Futures)
-biconomy-futures,Biconomy (Futures)
-variational-omni,Variational Omni
-bitfinex_futures,Bitfinex (Futures)
-prime_xbt,PrimeXBT
 bitunix_futures,Bitunix Futures
-blofin,BloFin (Futures)
+biconomy-futures,Biconomy (Futures)
+bitfinex_futures,Bitfinex (Futures)
+variational-omni,Variational Omni
 alphax-futures,AlphaX (Futures)
-huobi_dm,HTX Futures
+prime_xbt,PrimeXBT
+blofin,BloFin (Futures)
 lighter,Lighter
 kraken_futures,Kraken (Futures)
 grvt_futures,GRVT
+huobi_dm,HTX Futures
 kalshi,Kalshi
 edgex,edgeX
-lbank-futures,LBank (Futures)
 hotcoin-futures,Hotcoin (Futures)
+lbank-futures,LBank (Futures)
 gmx-perpetuals-v2-solana,GMX Perpetuals V2 (Solana)
 qfex,QFEX
 robinhood-chain-lighter-futures,Robinhood Chain Lighter (Futures)
 zoomex-futures,Zoomex (Futures)
 antarctic,Antarctic 
-levex-futures,LeveX (Futures)
 io-trader,IO Trader
+levex-futures,LeveX (Futures)
 btse_futures,BTSE (Futures)
 derive-futures,Derive (Futures)
 arcus-futures,Arcus (Futures)
-phoenix,Phoenix
-xox,XOX
-bbx,BBX
 sodex-futures,SoDEX (Futures)
+phoenix,Phoenix
+bbx,BBX
+xox,XOX
 polymarket-perps,Polymarket Perps
 apex-omni,ApeX Omni
 ondo-perps,Ondo Perps
 pacifica,Pacifica
 bitstamp-futures,Bitstamp by Robinhood (Futures)
-backpack-futures,Backpack (Futures)
 extended,Extended
+backpack-futures,Backpack (Futures)
+nado,Nado
 risex,RISEx
 gmx-perpetuals-v2-arbitrum,GMX Perpetuals V2 (Arbitrum)
-nado,Nado
-dydx_chain,dYdX Chain
 orderly_network_derivatives_evm,Orderly (Derivatives)
 niza-fun-futures,Niza.fun (Futures)
-globe_exchange_derivatives,Globe (Derivatives)
 aqx_derivatives,Flipster
+dydx_chain,dYdX Chain
+globe_exchange_derivatives,Globe (Derivatives)
 woo_network_futures,WOO X (Futures)
 bullish-futures,Bullish (Futures)
 paradex,Paradex
 aevo,Aevo
 bulk,BULK
-decibel,Decibel
 gate-perp-dex,Gate DEX
 bigone_futures,BigONE Futures
+decibel,Decibel
 gtrade-arbitrum,gTrade (Arbitrum)
 gmx-perpetuals-v2-avalanche,GMX Perpetuals V2 (Avalanche)
-strike-finance,Strike Finance
-gemini_derivatives,Gemini Derivatives
 katana-perps,Katana Perps
 injective_futures,Helix (Futures)
+gemini_derivatives,Gemini Derivatives
+strike-finance,Strike Finance
 valr-futures,VALR Futures
 delta_futures,Delta Exchange (Futures)
-synfutures,SynFutures
 hashkey-global-futures,HashKey Global (Futures)
-kiloex-bsc,KiloEx (BSC)
+synfutures,SynFutures
+standx,StandX
 gtrade-base,gTrade (Base)
 synthetix-perps,Synthetix
 storm-trade,Storm Trade
-kiloex-base,KiloEx (Base)
 hitbtc_derivatives,HitBTC (Derivatives)
-dipcoin-futures,Dipcoin (Futures)
-standx,StandX
 turboflow,TurboFlow
-kiloex-opbnb,KiloEx (opBnb)
 ekiden,Ekiden
 sparkdex-perps,SparkDEX Perps
 gtrade-polygon,gTrade (Polygon)
+dipcoin-futures,Dipcoin (Futures)
 margin-trade-futures,Margin Trade (Futures)
 deriw,DeriW
 bitmex,BitMEX (Derivative)
@@ -182,6 +179,8 @@ surf-protocol,Surf Protocol
 ox-fun,Quanto
 equation,Equation
 dextoro,DexToro Pro
+kiloex-opbnb,KiloEx (opBnb)
+kiloex-bsc,KiloEx (BSC)
 kiloex-manta-pacific,KiloEx (Manta Pacific)
 blitz,Blitz
 aboard-exchange,Aboard Exchange
@@ -207,6 +206,7 @@ d8x-futures,D8X (Berachain)
 myx-linea,MYX (Linea)
 myx-bsc,MYX (BSC)
 enclave-markets,EnclaveX
+kiloex-base,KiloEx (Base)
 dmex,DMEX
 merkle_trade,Merkle Trade
 ostium,Ostium
