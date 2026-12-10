@@ -1,21 +1,21 @@
 id,name
 binance_futures,Binance (Futures)
 okex_swap,OKX (Futures)
-gate_futures,Gate (Futures)
-hyperliquid,Hyperliquid (Futures)
-coinw_futures,CoinW (Futures)
-weex-futures,WEEX (Futures)
 xt_derivatives,XT.COM (Derivatives)
-mxc_futures,MEXC (Futures)
+gate_futures,Gate (Futures)
+coinw_futures,CoinW (Futures)
+hyperliquid,Hyperliquid (Futures)
+weex-futures,WEEX (Futures)
 bybit,Bybit (Futures)
-whitebit_futures,WhiteBIT Futures
+mxc_futures,MEXC (Futures)
 bydfi-futures,BYDFi (Futures)
 orangex_futures,OrangeX Futures
+whitebit_futures,WhiteBIT Futures
 tapbit-futures,Tapbit (Futures)
 toobit_derivatives,Toobit Futures
 bitget_futures,Bitget Futures
-bingx_futures,BingX (Futures)
 deribit,Deribit
+bingx_futures,BingX (Futures)
 deepcoin_derivatives,Deepcoin (Derivatives)
 kcex-futures,KCEX (Futures)
 coinup-futures,CoinUp.io (Futures)
@@ -28,7 +28,6 @@ aster,Aster (Futures)
 ourbit-futures,Ourbit (Futures)
 bitrue_futures,Bitrue (Futures)
 bitkan-futures,BitKan (Futures)
-biconomy-futures,Biconomy (Futures)
 bitfinex_futures,Bitfinex (Futures)
 variational-omni,Variational Omni
 bitunix_futures,Bitunix Futures
@@ -41,34 +40,35 @@ grvt_futures,GRVT
 kalshi,Kalshi
 edgex,edgeX
 huobi_dm,HTX Futures
-hotcoin-futures,Hotcoin (Futures)
 qfex,QFEX
+hotcoin-futures,Hotcoin (Futures)
+zoomex-futures,Zoomex (Futures)
+antarctic,Antarctic 
 gmx-perpetuals-v2-solana,GMX Perpetuals V2 (Solana)
 robinhood-chain-lighter-futures,Robinhood Chain Lighter (Futures)
-antarctic,Antarctic 
-zoomex-futures,Zoomex (Futures)
 io-trader,IO Trader
 levex-futures,LeveX (Futures)
 btse_futures,BTSE (Futures)
 derive-futures,Derive (Futures)
-arcus-futures,Arcus (Futures)
 phoenix,Phoenix
+arcus-futures,Arcus (Futures)
+ondo-perps,Ondo Perps
 sodex-futures,SoDEX (Futures)
 bbx,BBX
 xox,XOX
-ondo-perps,Ondo Perps
 apex-omni,ApeX Omni
-polymarket-perps,Polymarket Perps
+dydx_chain,dYdX Chain
 pacifica,Pacifica
 bitstamp-futures,Bitstamp by Robinhood (Futures)
-gmx-perpetuals-v2-arbitrum,GMX Perpetuals V2 (Arbitrum)
+biconomy-futures,Biconomy (Futures)
+polymarket-perps,Polymarket Perps
 extended,Extended
 backpack-futures,Backpack (Futures)
-risex,RISEx
+gmx-perpetuals-v2-arbitrum,GMX Perpetuals V2 (Arbitrum)
 nado,Nado
+risex,RISEx
 orderly_network_derivatives_evm,Orderly (Derivatives)
 niza-fun-futures,Niza.fun (Futures)
-dydx_chain,dYdX Chain
 globe_exchange_derivatives,Globe (Derivatives)
 aqx_derivatives,Flipster
 woo_network_futures,WOO X (Futures)
@@ -79,25 +79,24 @@ gate-perp-dex,Gate DEX
 bulk,BULK
 bigone_futures,BigONE Futures
 gtrade-arbitrum,gTrade (Arbitrum)
+valr-futures,VALR Futures
 decibel,Decibel
 katana-perps,Katana Perps
-valr-futures,VALR Futures
 injective_futures,Helix (Futures)
-synfutures,SynFutures
 delta_futures,Delta Exchange (Futures)
-turboflow,TurboFlow
+strike-finance,Strike Finance
 gemini_derivatives,Gemini Derivatives
 gmx-perpetuals-v2-avalanche,GMX Perpetuals V2 (Avalanche)
-strike-finance,Strike Finance
 hashkey-global-futures,HashKey Global (Futures)
 gtrade-base,gTrade (Base)
+synfutures,SynFutures
 storm-trade,Storm Trade
 synthetix-perps,Synthetix
 dipcoin-futures,Dipcoin (Futures)
 sparkdex-perps,SparkDEX Perps
+turboflow,TurboFlow
 gtrade-polygon,gTrade (Polygon)
 deriw,DeriW
-ekiden,Ekiden
 bitmex,BitMEX (Derivative)
 bitflyer_futures,Bitflyer (Futures)
 gmo_japan_futures,GMO Coin Japan (Futures)
@@ -221,4 +220,5 @@ astros,Astros
 overlay-protocol,Overlay Protocol 
 niza-fun,Niza.fun
 margin-trade-futures,Margin Trade (Futures)
+ekiden,Ekiden
 rwaperp,RWAperp
